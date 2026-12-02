@@ -7,24 +7,27 @@ export default function Home() {
   const [vistaActiva, setVistaActiva] = useState("listado"); // puede ser "listado" o "mapa"
 
   // --- DATOS Y ESTADO DEL CARRUSEL DE PROFESIONALES ---
-  const profesionales = [
+const profesionales = [
     {
-      nombre: "[Nombre del Profesional 1]",
-      especialidad: "[Especialidad Principal 1]",
-      cobertura: "Particular y Osde",
-      descripcion: "Médico egresado con Honores. Especialista en tratamientos no invasivos. Más de 15 años de trayectoria clínica en instituciones de prestigio, garantizando un enfoque humano y seguimiento continuo."
+      nombre: "[Profesional 1]",
+      especialidad: "Psicología Clínica",
+      foto: "/profesionales/perfil_estandar.jpg",
+      cobertura: "Particular y Obras Sociales",
+      descripcion: "Especialista en abordaje integral de adicciones y acompañamiento terapéutico individual y familiar. [Completar matrícula y formación]."
     },
     {
-      nombre: "[Nombre del Profesional 2]",
-      especialidad: "[Especialidad Principal 2]",
-      cobertura: "Particular y Swiss Medical",
-      descripcion: "Jefa de residentes en el Hospital Central (2018-2022). Atención empática orientada a adultos mayores y patologías crónicas. Certificación internacional en nuevas tecnologías de diagnóstico."
+      nombre: "[Profesional 2]",
+      especialidad: "Psiquiatría",
+      foto: "/profesionales/perfil_estandar.jpg",
+      cobertura: "Particular y Obras Sociales",
+      descripcion: "Evaluación diagnóstica, seguimiento farmacológico y abordaje interdisciplinario en salud mental. [Completar matrícula y formación]."
     },
     {
-      nombre: "[Nombre del Profesional 3]",
-      especialidad: "[Especialidad Principal 3]",
-      cobertura: "Jerárquicos Salud y PAMI",
-      descripcion: "Especialista en cirugía mínimamente invasiva. Investigador adjunto con múltiples publicaciones. Trato cálido y personalizado para asegurar la pronta y efectiva recuperación del paciente."
+      nombre: "[Profesional 3]",
+      especialidad: "Trabajo Social",
+      foto: "/profesionales/perfil_estandar.jpg",
+      cobertura: "Particular y Obras Sociales",
+      descripcion: "Entrevistas de admisión, evaluación del entorno sociofamiliar y articulación de redes de contención. [Completar matrícula y formación]."
     }
   ];
   
@@ -122,9 +125,13 @@ export default function Home() {
               <button onClick={retrocederProf} className="text-4xl text-gray-300 hover:text-teal-600 transition p-1 md:p-2 z-10">&lsaquo;</button>
               
               <div className="flex-1 flex flex-col md:flex-row gap-6 md:gap-10 items-center md:items-start">
-                {/* Foto a la Izquierda */}
-                <div className="w-32 h-32 md:w-40 md:h-40 bg-gray-200 rounded-full flex-shrink-0 shadow-inner"></div>
-                
+               {/* Foto a la Izquierda */}
+                  <img
+                    src={profesionales[indiceProf].foto}
+                    alt={profesionales[indiceProf].nombre}
+                    className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover flex-shrink-0 shadow-inner bg-gray-200"
+                  />
+
                 {/* Descripción a la Derecha */}
                 <div className="flex-1 flex flex-col justify-center text-center md:text-left">
                   <h3 className="text-2xl md:text-3xl font-bold text-teal-700 mb-1">{profesionales[indiceProf].nombre}</h3>
