@@ -51,7 +51,7 @@ export default function Home() {
       {/* Navbar Minimalista */}
       <nav className="bg-white shadow-sm sticky top-0 z-20 border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="text-2xl font-bold text-teal-600">[Logo Clínica]</div>
+          <img src="/Logo1.PNG" alt="Logo" className="h-12 w-auto" />
           <div className="flex items-center space-x-4 text-gray-600">
             <span className="hidden md:inline font-medium">Mi Cuenta</span>
             <div className="w-8 h-8 bg-gray-200 rounded-full flex items-center justify-center">👤</div>
@@ -221,11 +221,11 @@ export default function Home() {
       </section>
 
       {/* Footer Minimalista */}
-      <footer className="bg-gray-900 text-white py-8">
+      <footer className="bg-[#0F1522] text-white py-8">
         <div className="max-w-7xl mx-auto px-4 text-center md:text-left flex flex-col md:flex-row justify-between items-center">
           <div>
-            <p className="font-bold text-xl">[Logo Clínica]</p>
-            <p className="text-gray-500 text-sm mt-2">© 2026 Todos los derechos reservados.</p>
+            <img src="/LogoFooter.PNG" alt="Logo" className="h-12 w-auto" />
+            <p className="text-gray-600 text-sm mt-2">© 2026 Todos los derechos reservados.</p>
           </div>
           <div className="mt-4 md:mt-0 flex space-x-6 text-sm text-gray-400">
             <a href="#" className="hover:text-white transition">Centro de ayuda</a>
